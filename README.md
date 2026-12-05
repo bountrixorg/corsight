@@ -1,10 +1,6 @@
 
 # <div align="center">CORSIGHT — PROFESSIONAL EDITION v1.3</div>
 
-<div align="center">
-  <img src="https://github.com/loxray303/Template/blob/main/corsight.png" alt="CORSIGHT Logo" width="600px" />
-</div>
-
 ```ascii                                            
  _____ _____ _____ _____ _____ _____ _____ _____ 
 |     |     | __  |   __|     |   __|  |  |_   _|
