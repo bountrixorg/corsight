@@ -2,7 +2,7 @@
 # <div align="center">CORSIGHT — PROFESSIONAL EDITION v1.3</div>
 
 <div align="center">
-  <img src="https://github.com/INTELEON404/Template/blob/main/corsight.png" alt="CORSIGHT Logo" width="600px" />
+  <img src="https://github.com/loxray303/Template/blob/main/corsight.png" alt="CORSIGHT Logo" width="600px" />
 </div>
 
 ```ascii                                            
